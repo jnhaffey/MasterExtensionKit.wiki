@@ -7,4 +7,4 @@
  * [MEK.Numerics](https://github.com/jnhaffey/MasterExtensionKit/wiki/MasterExtensionKit.Numerics)
  * [MEK.Strings](https://github.com/jnhaffey/MasterExtensionKit/wiki/MasterExtensionKit.Strings)
  * [MEK.Core](https://github.com/jnhaffey/MasterExtensionKit/wiki/MasterExtenionKit.Core)
-* [Versions](https://github.com/jnhaffey/MasterExtensionKit/wiki/Versioning)
+* [Versions](https://github.com/jnhaffey/MasterExtensionKit/wiki/Versions)
