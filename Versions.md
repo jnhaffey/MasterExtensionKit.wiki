@@ -4,7 +4,7 @@
 * __Added__:  
 	* MasterExtenionKit.Datetimes.IsWeekend
 	* MasterExtenionKit.Datetimes.Age
-	* MasterExtenionKit.Datetimes.
+	* MasterExtenionKit.Datetimes.StartOfWeek
 	* MasterExtenionKit.Enumerations.GetDescription
 	* MasterExtensionKit.Numerics.IsEven
 	* MasterExtensionKit.Numerics.IsOdd
