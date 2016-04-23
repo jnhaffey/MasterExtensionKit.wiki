@@ -2,25 +2,25 @@
 **Release Date**: TBD  
 **Changes**:  
 * __Added__:  
-	* MasterExtenionKit.Datetimes.IsWeekend
-	* MasterExtenionKit.Datetimes.Age
-	* MasterExtenionKit.Datetimes.StartOfWeek
-	* MasterExtenionKit.Enumerations.GetDescription
-	* MasterExtensionKit.Numerics.IsEven
-	* MasterExtensionKit.Numerics.IsOdd
-	* MasterExtensionKit.Numerics.IsGreaterThan
-	* MasterExtensionKit.Numerics.IsGreaterThanOrEqual
-	* MasterExtensionKit.Numerics.IsLessThan
-	* MasterExtensionKit.Numerics.IsLessThanOrEqual
-	* MasterExtensionKit.String.IsNumeric
-	* MasterExtensionKit.String.IsValidEmail
-	* MasterExtensionKit.String.Encrypt
-	* MasterExtensionKit.String.Decrypt
-	* MasterExtensionKit.String.ToInteger
-	* MasterExtensionKit.String.ToPascolCase
-	* MasterExtensionKit.String.ToCamelCase
-	* MasterExtensionKit.String.ToProperCase
-	* MasterExtensionKit.String.IsValidPostalCode
+	* MasterExtenionKit.Datetimes.Checks.IsWeekend
+	* MasterExtenionKit.Datetimes.Functions.Age
+	* MasterExtenionKit.Datetimes.Functions.StartOfWeek
+	* MasterExtenionKit.Enumerations.Functions.GetDescription
+	* MasterExtensionKit.Numerics.Checks.IsEven
+	* MasterExtensionKit.Numerics.Checks.IsOdd
+	* MasterExtensionKit.Numerics.Checks.IsGreaterThan
+	* MasterExtensionKit.Numerics.Checks.IsGreaterThanOrEqual
+	* MasterExtensionKit.Numerics.Checks.IsLessThan
+	* MasterExtensionKit.Numerics.Checks.IsLessThanOrEqual
+	* MasterExtensionKit.String.Checks.IsNumeric
+	* MasterExtensionKit.String.Checks.IsValidEmail
+	* MasterExtensionKit.String.Functions.Encrypt
+	* MasterExtensionKit.String.Functions.Decrypt
+	* MasterExtensionKit.String.Functions.ToInteger
+	* MasterExtensionKit.String.Functions.ToPascolCase
+	* MasterExtensionKit.String.Functions.ToCamelCase
+	* MasterExtensionKit.String.Functions.ToProperCase
+	* MasterExtensionKit.String.Checks.IsValidPostalCode
 * __Updated__:
 	* None  
 * __Removed__:
