@@ -37,3 +37,38 @@ _Parameters_: ignoreError is optional and has a default value of true.  If switc
 _Returns_: Nullable Integer  
 _Details_: Converts the given string value to an integer.  If unable to convert, by default will return a null, else if ignoreError is true it will throw an exception.
 _Possible Exceptions_:  ConversionFailureException
+
+### ToPascolCase  
+_Full Namespace_: MasterExtensionKit.String.Functions  
+_Signature_: String.ToPascolCase()  
+_Parameters_: None  
+_Returns_: String  
+_Details_: Converts the given string to Pascol Case Style  
+_Possible Exceptions_:  None  
+
+### ToCamelCase  
+_Full Namespace_: MasterExtensionKit.String.Functions  
+_Signature_: String.ToCamelCase()  
+_Parameters_: None  
+_Returns_: String  
+_Details_: Converts the given string to Camel Case Style  
+_Possible Exceptions_:  None  
+
+### ToProperCase  
+_Full Namespace_: MasterExtensionKit.String.Functions  
+_Signature_: String.ToProperCase()  
+_Parameters_: None  
+_Returns_: String  
+_Details_: Converts the given string to Proper Case Style  
+_Possible Exceptions_:  None  
+
+### IsValidPostalCode  
+_Full Namespace_: MasterExtensionKit.String.Checks  
+_Signature_: String.IsValidPostalCode(Country countryToValidate)  
+_Parameters_: Country is an enumeration in the same namespace of available countries that can be validated.  
+_Returns_: Boolean  
+_Details_: Returns true if the given string matches the postal code for the provided country  
+_Possible Exceptions_:  None  
+**The _Country_ enumeration currently supports:**    
+* United States
+* United Kingdom
