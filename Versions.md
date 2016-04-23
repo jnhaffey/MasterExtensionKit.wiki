@@ -21,6 +21,7 @@
 	* MasterExtensionKit.String.Functions.ToCamelCase
 	* MasterExtensionKit.String.Functions.ToProperCase
 	* MasterExtensionKit.String.Checks.IsValidPostalCode
+	* MasterExtensionKit.String.Functions.ComputeHash
 * __Updated__:
 	* None  
 * __Removed__:
