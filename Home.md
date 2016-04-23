@@ -16,7 +16,7 @@ Currently, the Master Extension Kit has the following Namespaces:
 * MasterExtensionKit.Numerics
   * Total Extensions: **14**
 * MasterExtensionKit.Strings
-  * Total Extensions: **5**
+  * Total Extensions: **9**
 
 Namespaces will be added as new extensions for different types/classes are added.
 
