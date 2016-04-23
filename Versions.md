@@ -14,13 +14,13 @@
 	* MasterExtensionKit.Numerics.Checks.IsLessThanOrEqual
 	* MasterExtensionKit.String.Checks.IsNumeric
 	* MasterExtensionKit.String.Checks.IsValidEmail
+	* MasterExtensionKit.String.Checks.IsValidPostalCode
 	* MasterExtensionKit.String.Functions.Encrypt
 	* MasterExtensionKit.String.Functions.Decrypt
 	* MasterExtensionKit.String.Functions.ToInteger
 	* MasterExtensionKit.String.Functions.ToPascolCase
 	* MasterExtensionKit.String.Functions.ToCamelCase
 	* MasterExtensionKit.String.Functions.ToProperCase
-	* MasterExtensionKit.String.Checks.IsValidPostalCode
 	* MasterExtensionKit.String.Functions.ComputeHash
 * __Updated__:
 	* None  
