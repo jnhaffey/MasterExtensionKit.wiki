@@ -13,3 +13,11 @@ _Parameters_: None
 _Returns_: Integer  
 _Details_: Using the DateTime, it returns the number of years since today.  
 _Possible Exceptions_: None  
+
+### StartOfWeek
+_Full Namespace_: MasterExtensionKit.Datetimes.Functions  
+_Signature_: DateTime.StartOfWeek(DayOfWeek startOfWeek)  
+_Parameters_: startOfWeek is DayOfWeek and defaults to Monday  
+_Returns_: DateTime  
+_Details_: Get the start of the week for the given date.  
+_Possible Exceptions_: None  

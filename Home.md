@@ -10,7 +10,7 @@ Currently, the Master Extension Kit has the following Namespaces:
 * MasterExtensionKit.Collections
   * Total Extensions: **0**
 * MasterExtensionKit.Datetimes
-  * Total Extensions: **2**
+  * Total Extensions: **3**
 * MasterExtensionKit.Enumerations
   * Total Extensions: **1**
 * MasterExtensionKit.Numerics
