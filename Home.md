@@ -4,7 +4,7 @@ The Master Extension Kit is an attempt to bring together a wide range of extensi
 
 In this Wiki, you will find a breakdown of all the extensions that are currently in the Master Extension Kit
 
-Current Version: _1.0.0.0_
+Current Version: _1.0.2_
 
 Currently, the Master Extension Kit has the following Namespaces:
 * MasterExtensionKit.Collections
