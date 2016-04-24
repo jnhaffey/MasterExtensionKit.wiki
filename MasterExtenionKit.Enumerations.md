@@ -31,7 +31,7 @@ _Possible Exceptions_: None
 **_Requires the use of the EnumDescription Attribute._**  
 
 #### GetGuid
-_Signature_: `Enumeration.GetGuid()  
+_Signature_: `Enumeration.GetGuid()`  
 _Parameters_: None  
 _Returns_: `Guid`  
 _Details_: Will Return the Guid Value for a given Enumeration, if one has been applied.  
@@ -39,7 +39,7 @@ _Possible Exceptions_: None
 **_Requires the use of the EnumGuid Attribute._**  
 
 #### GetEnumValue
-_Signature_: `Enumeration.GetEnumValue(Guid value)  
+_Signature_: `Enumeration.GetEnumValue(Guid value)`  
 _Parameters_: Value is the Guid that will be looked for  
 _Returns_: `Enumeration`  
 _Details_: Will Return the Enumeration Value for a given Enumeration, if one is found with the provided Guid Value applied.  
