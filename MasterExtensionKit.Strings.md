@@ -37,6 +37,14 @@ _Details_: Converts the given string to Proper Case Style
 _Possible Exceptions_:  None  
 _Released In Version_: 1.0.2  
 
+#### ToDateTime
+_Signature_: `String.ToDateTime()`  
+_Parameters_: None  
+_Returns_: `DateTime`  
+_Details_: Converts the given string to a Nullable DateTime Object  
+_Possible Exceptions_:  None  
+_Released In Version_: 1.1.0  
+
 # Functions
 _Full Namespace_: MasterExtensionKit.String.Functions  
 #### Encrypt
@@ -88,6 +96,30 @@ _Returns_: `Boolean`
 _Details_: Returns true if the given string matches the postal code for the provided country  
 _Possible Exceptions_:  None  
 _Released In Version_: 1.0.2  
+
+#### HasValue
+_Signature_: `String.HasValue()`  
+_Parameters_: None  
+_Returns_: `Boolean`  
+_Details_: Returns true if the given string has any value  
+_Possible Exceptions_:  None  
+_Released In Version_: 1.1.0  
+
+#### IsGuid
+_Signature_: `String.IsGuid()`  
+_Parameters_: None  
+_Returns_: `Boolean`  
+_Details_: Returns true if the given string is a valid Guid  
+_Possible Exceptions_:  None  
+_Released In Version_: 1.1.0  
+
+#### IsValidIpAddress
+_Signature_: `String.IsValidIpAddress()`  
+_Parameters_: None  
+_Returns_: `Boolean`  
+_Details_: Returns true if the given string is a valid IP Address  
+_Possible Exceptions_:  None  
+_Released In Version_: 1.1.0  
 
 # Enumerations
 _Full Namespace_: MasterExtensionKit.String.Enumerations  

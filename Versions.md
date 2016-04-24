@@ -7,6 +7,12 @@
     * MasterExtensionKit.Enumerations.Functions 
     	* GetGuid 
     	* GetEnumValue  
+	* MasterExtensionKit.String.Validations
+		* HasValue
+		* IsGuid
+		* IsValidIpAddress
+	* MasterExtensionKit.String.Functions
+		* ToDateTime
 * __Updated__:
 	* MasterExtensionKit.Enumerations.Attributes
 		* Prevented Multiple Instances of EnumDescriptionAttribute  
