@@ -1,5 +1,5 @@
 **Version**: 1.0.0.0  
-**Release Date**: TBD  
+**Release Date**: 24-04-2016  
 **Changes**:  
 
 * __Added__:  
