@@ -1,27 +1,49 @@
 **Version**: 1.0.0.0  
 **Release Date**: TBD  
 **Changes**:  
+
 * __Added__:  
-	* MasterExtenionKit.Datetimes.Checks.IsWeekend
-	* MasterExtenionKit.Datetimes.Functions.Age
-	* MasterExtenionKit.Datetimes.Functions.StartOfWeek
-	* MasterExtenionKit.Enumerations.Functions.GetDescription
-	* MasterExtensionKit.Numerics.Checks.IsEven
-	* MasterExtensionKit.Numerics.Checks.IsOdd
-	* MasterExtensionKit.Numerics.Checks.IsGreaterThan
-	* MasterExtensionKit.Numerics.Checks.IsGreaterThanOrEqual
-	* MasterExtensionKit.Numerics.Checks.IsLessThan
-	* MasterExtensionKit.Numerics.Checks.IsLessThanOrEqual
-	* MasterExtensionKit.String.Checks.IsNumeric
-	* MasterExtensionKit.String.Checks.IsValidEmail
-	* MasterExtensionKit.String.Checks.IsValidPostalCode
-	* MasterExtensionKit.String.Functions.Encrypt
-	* MasterExtensionKit.String.Functions.Decrypt
-	* MasterExtensionKit.String.Functions.ToInteger
-	* MasterExtensionKit.String.Functions.ToPascolCase
-	* MasterExtensionKit.String.Functions.ToCamelCase
-	* MasterExtensionKit.String.Functions.ToProperCase
-	* MasterExtensionKit.String.Functions.ComputeHash
+	* MasterExtensionKit.Collections.Functions
+		* ShuffleEnumerable
+		* WhereIfEnumerable
+	* MasterExtensionKit.Core.Exception
+		* ConversionFailure
+	* MasterExtensionKit.Datetimes.Functions
+		* Age
+		* StartOfWeek
+	* MasterExtensionKit.Datetimes.Validations
+		* IsWeekend
+    * MasterExtensionKit.Enumerations.Attributes
+    	* EnumDescription
+	* MasterExtensionKit.Enumerations.Functions
+    	* GetDescription
+	* MasterExtensionKit.Numerics.Validations
+    	* IsEven
+		* IsOdd
+		* IsGreaterThan
+		* IsGreaterThanOrEqual
+		* IsLessThan
+		* IsLessThanOrEqual
+	* MasterExtensionKit.String.Converters
+		* ToHash
+		* ToInteger
+		* ToTextStyle
+    * MasterExtensionKit.String.Enumerations
+    	* Country
+    	* HashType
+	* MasterExtensionKit.String.Functions
+    	* Encrypt
+		* Decrypt
+	* MasterExtensionKit.String.Validations
+    	* ToInteger
+		* ToPascolCase
+		* ToCamelCase
+		* ToProperCase
+		* ComputeHash
+	* MasterExtensionKit.String.Validations
+    	* IsNumeric
+		* IsValidEmail
+		* IsValidPostalCode
 * __Updated__:
 	* None  
 * __Removed__:

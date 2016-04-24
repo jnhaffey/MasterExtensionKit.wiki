@@ -8,15 +8,15 @@ Current Version: _1.0.0.0_
 
 Currently, the Master Extension Kit has the following Namespaces:
 * MasterExtensionKit.Collections
-  * Total Extensions: **0**
+  * Total Extensions: **2**
 * MasterExtensionKit.Datetimes
   * Total Extensions: **3**
 * MasterExtensionKit.Enumerations
   * Total Extensions: **1**
 * MasterExtensionKit.Numerics
-  * Total Extensions: **14**
+  * Total Extensions: **6**
 * MasterExtensionKit.Strings
-  * Total Extensions: **10**
+  * Total Extensions: **13**
 
 Namespaces will be added as new extensions for different types/classes are added.
 
