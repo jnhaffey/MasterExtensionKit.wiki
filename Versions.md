@@ -1,7 +1,21 @@
-**Version**: 1.0.0.0  
+**Version**: 1.1.0  
+**Release Date**: TBD  
+**Changes**:  
+* __Added__:  
+	* MasterExtensionKit.Enumerations.Attributes
+		* EnumGuidAttribute 
+    * MasterExtensionKit.Enumerations.Functions 
+    	* GetGuid 
+    	* GetEnumValue  
+* __Updated__:
+	* MasterExtensionKit.Enumerations.Attributes
+		* Prevented Multiple Instances of EnumDescriptionAttribute  
+* __Removed__:
+	* None  
+
+**Version**: 1.0.0  
 **Release Date**: 24-04-2016  
 **Changes**:  
-
 * __Added__:  
 	* MasterExtensionKit.Collections.Functions
 		* ShuffleEnumerable
