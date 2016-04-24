@@ -45,7 +45,7 @@ _Returns_: `Enumeration`
 _Details_: Will Return the Enumeration Value for a given Enumeration, if one is found with the provided Guid Value applied.  
 _Possible Exceptions_: None  
 **_Requires the use of the EnumGuid Attribute._**  
-**NOTE:** You must use an instance of the Enumeration for the method to be visable.
+**NOTE:** You must use an instance of the Enumeration for the method to be visible.
 
 # Validations
 _Full Namespace_: MasterExtensionKit.Enumerations.Validations  
