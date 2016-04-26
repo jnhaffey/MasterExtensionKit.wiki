@@ -1,7 +1,7 @@
 **Version**: 2.0.0  
 **Release Date**: TBD  
 **Changes**:  
-__COMING SOON__
+COMING SOON
 
 **Version**: 1.1.0  
 **Release Date**: Deverted to Version 2.0.0  
