@@ -1,5 +1,10 @@
-**Version**: 1.1.0  
+**Version**: 2.0.0  
 **Release Date**: TBD  
+**Changes**:  
+__COMING SOON__
+
+**Version**: 1.1.0  
+**Release Date**: Deverted to Version 2.0.0  
 **Changes**:  
 * __Added__:  
 	* MasterExtensionKit.Enumerations.Attributes
