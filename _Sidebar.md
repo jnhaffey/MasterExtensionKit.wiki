@@ -1,8 +1,8 @@
 * [Home](https://github.com/jnhaffey/MasterExtensionKit/wiki)  
 * [Submitting to the Collection](https://github.com/jnhaffey/MasterExtensionKit/wiki/Submitting-to-the-Collection)  
 * Types
- * [Attributes](https://github.com/jnhaffey/MasterExtensionKit/wiki/ComingSoon)
- * [Collections](https://github.com/jnhaffey/MasterExtensionKit/wiki/ComingSoon)
+ * [Attributes](https://github.com/jnhaffey/MasterExtensionKit/wiki/Attributes)
+ * [Collections](https://github.com/jnhaffey/MasterExtensionKit/wiki/Collections)
  * [Datetimes](https://github.com/jnhaffey/MasterExtensionKit/wiki/ComingSoon)
  * [Enumerations](https://github.com/jnhaffey/MasterExtensionKit/wiki/ComingSoon)
  * [Enums](https://github.com/jnhaffey/MasterExtensionKit/wiki/ComingSoon)

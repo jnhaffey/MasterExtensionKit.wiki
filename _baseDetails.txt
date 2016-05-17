@@ -1,6 +1,28 @@
-#### NAME
-_Signature_: TYPE.NAME()  
-_Parameters_: None.  
-_Returns_: N/A  
-_Details_: N/A  
-_Possible Exceptions_:  None  
+# TYPE
+## METHOD
+_Full Namespace_:  
+`NameSpace`
+
+**Description**:  
+TEXT
+
+**Signature(s)**:  
+``  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------| 
+| | | | |
+  
+**Returns**:  
+None
+  
+**Possible Exceptions**:  
+None
+
+**Example**:  
+~~~
+
+~~~
+___

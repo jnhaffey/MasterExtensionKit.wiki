@@ -1,0 +1,403 @@
+# Collections  
+## Compare
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Compares two collections of the same type
+
+**Signature(s)**:  
+`source.Compare<TSource>(IEnumerable<TSource> secondaryCollection)`  
+
+**Parameters**:
+
+|Name |Type |Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<TSource>` |The Source Collection|N/A |
+|secondaryCollection |`IEnumerable<TSource>` |The Secondary Collection|N/A |
+  
+**Returns**:  
+`CollectionCompareResults<TSource>`  
+Provides list of what is missing in each collection, respectively
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+`SourceEmptyException`
+
+**Example**:  
+~~~
+List<int> Collection1 = new List<int> {1, 2, 3, 4, 5, 6, 7};
+List<int> Collection2 = new List<int> {4, 5, 6, 7, 8, 9, 10};
+CollectionCompareResults<int> result = Collection1.Compare(Collection2);
+
+--- RESULT ---
+result.missingSourceRecords => {1, 2, 3}
+result.missingSecondaryRecords => {8, 9, 10}
+~~~
+___
+## DistinctBy
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Gets a distinct collection based on the key selector
+
+**Signature(s)**:  
+`source.DistinctBy<TSource, TKey>(Func<TSource, TKey> keySelector)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<TSource>` |The Source Collection|N/A |
+|keySelector |`Func<TSource, TKey>` |The Selection Key |N/A |
+  
+**Returns**:  
+`IEnumerable<TSource>`  
+The modified collection of Distinct Values
+  
+**Possible Exceptions**:  
+None
+
+**Example**:  
+~~~
+List<int> Collection2 = new List<int> {1, 2, 3, 4, 5, 6, 7, 4, 5, 6, 7, 8, 9, 10};
+var result = collection.DistinctBy(m => m).ToList();
+
+--- RESULT --
+result => {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+~~~
+___
+## FilterExact
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Tightly Filters the collection based on the given property and value
+
+**Signature(s)**:  
+`source.FilterExact<T>(string propertyName, string value)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source | `IEnumerable<T>` |The Collection Source |N/A |
+|propertyName |`String` |The property name |N/A |
+|value |`String` |The value of the property |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The filtered collection
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+`PropertyNotFoundException`
+
+**Example**:  
+~~~
+
+~~~
+___
+## Filter (v1)
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Loosely Filters the collection based on the given property and value
+
+**Signature(s)**:  
+`source.Filter<T>(string propertyName, string value)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+|propertyName |`String` |The property name |N/A |
+|value |`String` |The value of the property |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The filtered collection
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+`PropertyNotFoundException`
+
+**Example**:  
+~~~
+
+~~~
+___
+## Filter (v2)
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Loosely Filters the collection based on the given property and value
+
+**Signature(s)**:  
+`source.Filter<T>(PropertyInfo propertyInfo, string value)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+|propertyInfo |`PropertyInfo` |The property info |N/A |
+|value |`String` |The value of the property |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The filtered collection
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+
+**Example**:  
+~~~
+
+~~~
+___
+## OrderByAscending
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Orders the collection by the provided Property in Ascending Order
+
+**Signature(s)**:  
+`source.OrderByAscending<TSource>(string propertyName)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+|propertyName |`String` |The property name |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The ordered collection
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+`ArgumentNullException`  
+`PropertyNotFoundException`
+
+**Example**:  
+~~~
+
+~~~
+___
+## OrderByAscending
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Orders the collection by the given property in Descending Order
+
+**Signature(s)**:  
+`source.OrderByDescending<TSource>(string propertyName)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+|propertyName |`String` |The property name |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The ordered collection
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+`ArgumentNullException`  
+`PropertyNotFoundException`
+
+**Example**:  
+~~~
+
+~~~
+___
+## Page
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+ Reduces the collection to a given page length and given page
+
+**Signature(s)**:  
+`source.Page<T>(int pageSize, int pageNumber)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+|pageSize |`int` |The size of each page |10 |
+|pageNumber |`int` |The page wanting to be returned |1 |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The requested page of the paged collection
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+`PageOutOfRangeException`  
+
+**Example**:  
+~~~
+
+~~~
+___
+## Range
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Reduces the collection to the given range
+
+**Signature(s)**:  
+`source.Range<T>(int startIndex, int endIndex)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+|startIndex |`int` |The start of the range |N/A |
+|endIndex |`int` |The end of the range |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The requested range with in the collection
+  
+**Possible Exceptions**:  
+`SourceNullException`  
+`IndexOutOfRangeException`  
+
+**Example**:  
+~~~
+
+~~~
+___
+## Search
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Searches a collection for a term
+
+**Signature(s)**:  
+`source.Search<T>(string searchTerm)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+|searchTerm |`String` |The term to search for |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The filtered collection results from the search
+  
+**Possible Exceptions**:  
+`SourceNullException`    
+
+**Example**:  
+~~~
+
+~~~
+___
+## Shuffle
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+Shuffles the order of the collection
+
+**Signature(s)**:  
+`source.Shuffle<T>()`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<T>` |The Collection Source |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The shuffled collection
+  
+**Possible Exceptions**:  
+`SourceNullException`    
+
+**Example**:  
+~~~
+
+~~~
+___
+## WhereIf (v1)
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+ Executes the predicate, only if the condition is true
+
+**Signature(s)**:  
+`source.WhereIf<TSource>(bool condition, Func<TSource, bool> predicate)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IEnumerable<TSource>` |The Collection Source |N/A |
+|condition |`bool` |The condition flag to execute the predicate |N/A |
+|predicate |`Func<TSource, bool>` |The predicate to be executed |N/A |
+  
+**Returns**:  
+`IEnumerable<T>`  
+The collection filtered on the where clause, if executed
+  
+**Possible Exceptions**:  
+`SourceNullException`    
+
+**Example**:  
+~~~
+
+~~~
+___
+## WhereIf (v2)
+_Full Namespace_:  
+`MasterExtensionKit.Core.Collection.Functions`
+
+**Description**:  
+ Executes the predicate, only if the condition is true
+
+**Signature(s)**:  
+`source.WhereIf<TSource>(bool condition, Func<TSource, bool> predicate)`  
+
+**Parameters**:
+
+|Name |Type | Description |Default |
+|-----|------|------|------|
+|source |`IQueryable<TSource>` |The Collection Source |N/A |
+|condition |`bool` |The condition flag to execute the predicate |N/A |
+|predicate |`Func<TSource, bool>` |The predicate to be executed |N/A |
+  
+**Returns**:  
+`IQueryable<T>`  
+The collection filtered on the where clause, if executed
+  
+**Possible Exceptions**:  
+`SourceNullException`    
+
+**Example**:  
+~~~
+
+~~~
+___
