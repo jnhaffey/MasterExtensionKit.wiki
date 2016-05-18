@@ -1,3 +1,3 @@
 ###COMING SOON
 
-Due to the major refactoring of the project, these pages will return soon.
+Due to the major refactoring of the project, this page will return soon, after it has been updated.
