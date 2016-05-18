@@ -1,5 +1,9 @@
 # Attributes
-## EnumDescriptionAttribute
+**Special Section**:  
+This namespace does not hold extension methods.  
+You will find Attributes that are used by extension methods in this library here.
+
+## EnumDescription Attribute
 _Full Namespace_:  
 `MasterExtensionKit.Core.Attributes`
 
@@ -7,7 +11,7 @@ _Full Namespace_:
 Holds a Description Value for a given Enumeration Value
 
 **Signature(s)**:  
-`EnumDescription(String value)`  
+`[EnumDescription(String value)]`  
 
 **Parameters**:  
 
@@ -35,7 +39,7 @@ public enum DescriptiveEnum
 }
 ~~~
 ___
-## EnumGuidAttribute
+## EnumGuid Attribute
 _Full Namespace_:  
 `MasterExtensionKit.Core.Attributes`
 
@@ -43,8 +47,8 @@ _Full Namespace_:
 Holds a Guid Value for a given Enumeration Value
 
 **Signature(s)**:  
-`EnumGuidAttribute(String guid)`  
-`EnumGuidAttribute(Guid guid)`
+`[EnumGuidAttribute(String guid)]`  
+`[EnumGuidAttribute(Guid guid)]`
   
 **Parameters**:
  
