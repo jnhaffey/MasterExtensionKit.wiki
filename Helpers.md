@@ -29,7 +29,7 @@ The detected encoding type
 Any exception possible with File  
 
 **Example**:  
-~~~
+~~~C#
 
 --- RESULT ---
 ~~~
@@ -57,7 +57,7 @@ The file's encoding type
 Any exception possible with File  
 
 **Example**:  
-~~~
+~~~C#
 
 --- RESULT ---
 ~~~

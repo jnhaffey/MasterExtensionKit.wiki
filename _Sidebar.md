@@ -10,5 +10,5 @@
  * [Numbers](https://github.com/jnhaffey/MasterExtensionKit/wiki/Numbers)
  * [Objects](https://github.com/jnhaffey/MasterExtensionKit/wiki/Objects)
  * [StringBuilders](https://github.com/jnhaffey/MasterExtensionKit/wiki/StringBuilders)  
- * [Strings](https://github.com/jnhaffey/MasterExtensionKit/wiki/ComingSoon)
+ * [Strings](https://github.com/jnhaffey/MasterExtensionKit/wiki/Strings)
 * [Versions](https://github.com/jnhaffey/MasterExtensionKit/wiki/Versions)

@@ -25,7 +25,7 @@ The updated stringbuilder source
 `SourceNullException`  
 
 **Example**:  
-~~~
+~~~C#
 
 --- RESULT ---
 ~~~
@@ -55,7 +55,7 @@ The updated stringbuilder source
 `SourceNullException`  
 
 **Example**:  
-~~~
+~~~C#
 
 --- RESULT ---
 ~~~

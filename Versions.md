@@ -1,3 +1,20 @@
+**Version**: 2.1.0  
+**Release Date**: TBD  
+**Changes**:  
+* __Added__:
+	* MasterExtensionKit.Core.Strings.Validations
+		* Moved ContainsCultureInvariant from Functions
+		* Moved EqualsCultureInveriant from Functions  
+* __Updated__:
+	* MasterExtensionKit.Core.Strings.Converters
+		* Renamed ComputeHash => ToHash  
+	* MasterExtensionKit.Core.Strings.Functions
+		* Changed Encrypt and Decrypt to throw SourceNullExceptions when the source is null (previously throw ArgumentException)
+* __Removed__:
+	* MasterExtensionKit.Core.Strings.Functions
+		* Moved ContainsCultureInvariant to Validations
+		* Moved EqualsCultureInveriant to Validations  
+
 **Version**: 2.0.0  
 **Release Date**: 15-5-2016  
 **Changes**:  

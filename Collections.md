@@ -97,6 +97,7 @@ The filtered collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## Filter (v1)
@@ -128,6 +129,7 @@ The filtered collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## Filter (v2)
@@ -158,6 +160,7 @@ The filtered collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## OrderByAscending
@@ -189,6 +192,7 @@ The ordered collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## OrderByAscending
@@ -220,6 +224,7 @@ The ordered collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## Page
@@ -251,6 +256,7 @@ The requested page of the paged collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## Range
@@ -282,6 +288,7 @@ The requested range with in the collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## Search
@@ -311,6 +318,7 @@ The filtered collection results from the search
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## Shuffle
@@ -339,6 +347,7 @@ The shuffled collection
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## WhereIf (v1)
@@ -369,6 +378,7 @@ The collection filtered on the where clause, if executed
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___
 ## WhereIf (v2)
@@ -399,5 +409,6 @@ The collection filtered on the where clause, if executed
 **Example**:  
 ~~~C#
 
+--- RESULT ---
 ~~~
 ___

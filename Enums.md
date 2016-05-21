@@ -24,7 +24,7 @@ The stored description for the Enum Value, if one exists
 `SourceNullException`  
 
 **Example**:  
-~~~
+~~~C#
 
 --- RESULT ---
 ~~~
@@ -53,7 +53,7 @@ The stored guid for the Enum Value, if one exists
 `SourceNullException`  
 
 **Example**:  
-~~~
+~~~C#
 
 --- RESULT ---
 ~~~
@@ -87,7 +87,7 @@ The enum's value
 NOTE: _If ignoreError = True and an Exception occures, the default value for the enum will be returns._
 
 **Example**:  
-~~~
+~~~C#
 
 --- RESULT ---
 ~~~
