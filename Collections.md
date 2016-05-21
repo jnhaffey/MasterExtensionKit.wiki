@@ -25,7 +25,7 @@ Provides list of what is missing in each collection, respectively
 `SourceEmptyException`
 
 **Example**:  
-~~~
+~~~C#
 List<int> Collection1 = new List<int> {1, 2, 3, 4, 5, 6, 7};
 List<int> Collection2 = new List<int> {4, 5, 6, 7, 8, 9, 10};
 CollectionCompareResults<int> result = Collection1.Compare(Collection2);
@@ -60,7 +60,7 @@ The modified collection of Distinct Values
 None
 
 **Example**:  
-~~~
+~~~C#
 List<int> Collection2 = new List<int> {1, 2, 3, 4, 5, 6, 7, 4, 5, 6, 7, 8, 9, 10};
 var result = collection.DistinctBy(m => m).ToList();
 
@@ -95,7 +95,7 @@ The filtered collection
 `PropertyNotFoundException`
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -126,7 +126,7 @@ The filtered collection
 `PropertyNotFoundException`
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -156,7 +156,7 @@ The filtered collection
 `SourceNullException`  
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -187,7 +187,7 @@ The ordered collection
 `PropertyNotFoundException`
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -218,7 +218,7 @@ The ordered collection
 `PropertyNotFoundException`
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -249,7 +249,7 @@ The requested page of the paged collection
 `PageOutOfRangeException`  
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -280,7 +280,7 @@ The requested range with in the collection
 `IndexOutOfRangeException`  
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -309,7 +309,7 @@ The filtered collection results from the search
 `SourceNullException`    
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -337,7 +337,7 @@ The shuffled collection
 `SourceNullException`    
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -367,7 +367,7 @@ The collection filtered on the where clause, if executed
 `SourceNullException`    
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
@@ -397,7 +397,7 @@ The collection filtered on the where clause, if executed
 `SourceNullException`    
 
 **Example**:  
-~~~
+~~~C#
 
 ~~~
 ___
