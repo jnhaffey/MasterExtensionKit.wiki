@@ -11,7 +11,7 @@ _Full Namespace_:
 * UNITED_KINGDOM (1)
 
 ## HashType
-* MD5,
+* MD5 (DEFAULT)
 * RIPEMD160
 * SHA1
 * SHA256
