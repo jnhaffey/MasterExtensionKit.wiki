@@ -26,7 +26,7 @@ None
 None
 
 **Example**:  
-~~~
+~~~C#
 public enum DescriptiveEnum
 {
     NO_DESCRIPTION = 0,
@@ -69,7 +69,7 @@ None
 None
 
 **Example**:  
-~~~
+~~~C#
 public enum GuidEnum
 {
     NO_GUID = 0,
