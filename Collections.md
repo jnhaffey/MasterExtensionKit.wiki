@@ -96,8 +96,29 @@ The filtered collection
 
 **Example**:  
 ~~~C#
+public class Customer
+{
+    public int Id {get; set;}
+    public string firstName {get; set;}
+    public string lastName {get; set;}
+}
+
+List<Customer> collection = new List<Customer>
+{
+    new Customer {Id = 1, firstName = "John", lastName = "Smith"},
+    new Customer {Id = 2, firstName = "Jan", lastName = "Smith"},
+    new Customer {Id = 3, firstName = "John", lastName = "Doe"},
+    new Customer {Id = 4, firstName = "Fred", lastName = "Smith"},
+}
+
+var firstResults = collection.FilterExact("firstName","John");
+var secondResults = collection.FilterExact("lastName","Smith");
+var thirdResults = collection.FilterExact("firstName","Jo");
 
 --- RESULT ---
+firstResults => [{Id = 1, firstName = "John", lastName = "Smith"},{Id = 3, firstName = "John", lastName = "Doe"}]
+secondResults => [{Id = 1, firstName = "John", lastName = "Smith"},{Id = 2, firstName = "Jan", lastName = "Smith"},{Id = 4, firstName = "Fred", lastName = "Smith"}]
+thirdResults => []
 ~~~
 ___
 ## Filter (v1)
@@ -128,8 +149,25 @@ The filtered collection
 
 **Example**:  
 ~~~C#
+public class Customer
+{
+    public int Id {get; set;}
+    public string firstName {get; set;}
+    public string lastName {get; set;}
+}
+
+List<Customer> collection = new List<Customer>
+{
+    new Customer {Id = 1, firstName = "John", lastName = "Smith"},
+    new Customer {Id = 2, firstName = "Jan", lastName = "Smith"},
+    new Customer {Id = 3, firstName = "John", lastName = "Doe"},
+    new Customer {Id = 4, firstName = "Fred", lastName = "Smith"},
+}
+
+var results = collection.Filter("firstName","Jo");
 
 --- RESULT ---
+results => [{Id = 1, firstName = "John", lastName = "Smith"},{Id = 3, firstName = "John", lastName = "Doe"}]
 ~~~
 ___
 ## Filter (v2)
@@ -159,8 +197,27 @@ The filtered collection
 
 **Example**:  
 ~~~C#
+public class Customer
+{
+    public int Id {get; set;}
+    public string firstName {get; set;}
+    public string lastName {get; set;}
+}
+
+List<Customer> collection = new List<Customer>
+{
+    new Customer {Id = 1, firstName = "John", lastName = "Smith"},
+    new Customer {Id = 2, firstName = "Jan", lastName = "Smith"},
+    new Customer {Id = 3, firstName = "John", lastName = "Doe"},
+    new Customer {Id = 4, firstName = "Fred", lastName = "Smith"},
+}
+
+var propInfo = collection.First().GetType().GetProperty("firstName", BindingFlags.IgnoreCase | BindingFlags.Public | BindingFlags.Instance);
+
+var results = collection.Filter(propInfo,"Jo");
 
 --- RESULT ---
+results => [{Id = 1, firstName = "John", lastName = "Smith"},{Id = 3, firstName = "John", lastName = "Doe"}]
 ~~~
 ___
 ## OrderByAscending
