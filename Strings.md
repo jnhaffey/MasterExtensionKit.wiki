@@ -24,8 +24,11 @@ The string value
 
 **Example**:  
 ~~~C#
+string myString = "VGhlIHF1aWNrIGJyb3duIGZveCBqdW1wcyBvdmVyIGEgbGF6eSBkb2c=";
+var result = myString.FromBase64();
 
 --- RESULT ---
+result => "The quick brown fox jumps over a lazy dog"
 ~~~
 ## ToBase64
 _Full Namespace_:  
@@ -52,8 +55,11 @@ The string in base64 format
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.ToBase64();
 
 --- RESULT ---
+result => "VGhlIHF1aWNrIGJyb3duIGZveCBqdW1wcyBvdmVyIGEgbGF6eSBkb2c="
 ~~~
 ## ToBytes
 _Full Namespace_:  
@@ -81,8 +87,11 @@ The byte array of the given string
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.ToBytes();
 
 --- RESULT ---
+result => byte[] { 84, 0, 104, 0, 101, 0, 32, 0, 113, 0, 117, 0, 105, 0, 99, 0, 107, 0, 32, 0, 98, 0, 114, 0, 111, 0, 119, 0, 110, 0, 32, 0, 102, 0, 111, 0, 120, 0, 32, 0, 106, 0, 117, 0, 109, 0, 112, 0, 115, 0, 32, 0, 111, 0, 118, 0, 101, 0, 114, 0, 32, 0, 97, 0, 32, 0, 108, 0, 97, 0, 122, 0, 121, 0, 32, 0, 100, 0, 111, 0, 103, 0 }
 ~~~
 ## ToCamelCase
 _Full Namespace_:  
@@ -110,8 +119,11 @@ The modified string
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.ToCamelCase();
 
 --- RESULT ---
+result => "theQuickBrownFoxJumpsOverALazyDog"
 ~~~
 ## ToDateTime
 _Full Namespace_:  
@@ -139,8 +151,15 @@ A nullable DateTime Object set to the provided string date and time
 
 **Example**:  
 ~~~C#
+string firstDate = "13/12/2000";    // MOST OTHER FORMAT
+string secondDate = "12/13/2000";   // UNITED STATES FORMAT
+
+var result1 = firstDate.ToDateTime();
+var result2 = secondDate.ToDateTime();
 
 --- RESULT ---
+result1 => DateTime("12/13/2000 00:00:00.0");
+result2 => DateTime("12/13/2000 00:00:00.0");
 ~~~
 ## ToDecimal
 _Full Namespace_:  
@@ -169,8 +188,15 @@ A nullable decimal
 
 **Example**:  
 ~~~C#
+string firstNumber = "25.567";
+string secondNumber = "50";
+
+var result1 = firstNumber.ToDecimal();
+var result2 = secondNumber.ToDecimal();
 
 --- RESULT ---
+result1 => 25.567
+result2 => 50.0
 ~~~
 ## ToEnum
 _Full Namespace_:  
@@ -200,10 +226,21 @@ The enum's value in an enum object
 
 **Example**:  
 ~~~C#
+public enum UserType
+{
+    NONE = 0,
+    ADMINISTRATOR = 1,
+    MANAGER = 2,
+    CONSULTANT = 3
+}
+
+string admin = "Administrator";
+var result = admin.ToEnum<UserType>();
 
 --- RESULT ---
+result => UserType.ADMINISTERATOR
 ~~~
-## ComputeHash
+## ToHash
 _Full Namespace_:  
 `MasterExtensionKit.Core.Converters`
 
@@ -212,7 +249,7 @@ Computes the hash of the string using a specified hash algorithm
 NOTE: _Uses [MasterExtensionKit.Core.Enumerations.HashType](https://github.com/jnhaffey/MasterExtensionKit/wiki/Enumerations)_
 
 **Signature(s)**:  
-`source.ComputeHash(HashType hashType)`  
+`source.ToHash(HashType hashType)`  
 
 **Parameters**:
 
@@ -231,8 +268,11 @@ The resulting hash or an empty string on error
 
 **Example**:  
 ~~~C#
+string dataToHash = "I am test data that will be hashed";
+var result = dataToHash.ToHash(HashType.MD5);
 
 --- RESULT ---
+result => "df1bb7a4f090c13f0d5ae866e9505b86"
 ~~~
 ## ToInteger
 _Full Namespace_:  
@@ -261,8 +301,15 @@ A nullable integer
 
 **Example**:  
 ~~~C#
+string numberToConvert = "5";
+string decimalToConvert = "5.5";
+
+var result1 = numberToConvert.ToInteger();
+var result2 = decimalToConvert.ToInteger();
 
 --- RESULT ---
+result1 => 5
+result2 => Null (int?)
 ~~~
 ## ToPascalCase
 _Full Namespace_:  
@@ -290,8 +337,11 @@ The modified string
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.ToPascalCase();
 
 --- RESULT ---
+result => "TheQuickBrownFoxJumpsOverALazyDog"
 ~~~
 ## ToProperCase
 _Full Namespace_:  
@@ -319,8 +369,11 @@ The modified string
 
 **Example**:  
 ~~~C#
+string myString = "TheQuickBrownFoxJumpsOverALazyDog";
+var result = myString.ToPascalCase();
 
 --- RESULT ---
+result => "The quick brown fox jumps over a lazy dog"
 ~~~
 ---
 ## Encrypt
@@ -350,8 +403,11 @@ The encrypted string
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.Encrypt("secret");
 
 --- RESULT ---
+result => --ENCRYPTED STRING--
 ~~~
 ## Decrypt
 _Full Namespace_:  
@@ -380,8 +436,11 @@ The decrypted string
 
 **Example**:  
 ~~~C#
+string myString = --ENCRYPTED STRING--;
+var result = myString.Decrypt("secret");
 
 --- RESULT ---
+result => "The quick brown fox jumps over a lazy dog"
 ~~~
 ## GetWordCount
 _Full Namespace_:  
@@ -408,8 +467,11 @@ The count of words
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.GetWordCount();
 
 --- RESULT ---
+result => 9
 ~~~
 ## RemoveAlpha
 _Full Namespace_:  
@@ -436,8 +498,11 @@ The modified string value
 
 **Example**:  
 ~~~C#
+string myString = "Ny\f9jFzUx+%Y4qtwr/>c1?60j%]_d{KNUJ5%Kn=Bj{'<O,";
+var result = myString.RemoveAlpha();
 
 --- RESULT ---
+result => "\9+%4/>1?60%]_{5%={'<,"
 ~~~
 ## RemoveNonAlphaNumeric
 _Full Namespace_:  
@@ -464,8 +529,11 @@ The modified string value
 
 **Example**:  
 ~~~C#
+string myString = "Ny\f9jFzUx+%Y4qtwr/>c1?60j%]_d{KNUJ5%Kn=Bj{'<O,";
+var result = myString.RemoveAlpha();
 
 --- RESULT ---
+result => "Nyf9jFzUxY4qtwrc160jdKNUJ5KnBjO"
 ~~~
 ## RemoveNumeric
 _Full Namespace_:  
@@ -492,8 +560,11 @@ The modified string value
 
 **Example**:  
 ~~~C#
+string myString = "Ny\f9jFzUx+%Y4qtwr/>c1?60j%]_d{KNUJ5%Kn=Bj{'<O,";
+var result = myString.RemoveAlpha();
 
 --- RESULT ---
+result => "Ny\fjFzUx+%Yqtwr/>c?j%]_d{KNUJ%Kn=Bj{'<O,"
 ~~~
 ## Repeat
 _Full Namespace_:  
@@ -523,8 +594,11 @@ The modified string value
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.Repeat();
 
 --- RESULT ---
+result => "The quick brown fox jumps over a lazy dogThe quick brown fox jumps over a lazy dog"
 ~~~
 ## SaveToFile
 _Full Namespace_:  
@@ -555,8 +629,11 @@ True or false indicating if the file was saved successfully
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.SaveToFile("C:\FileToSave.txt");
 
 --- RESULT ---
+result => A file will be created at C:\ called FileToSave.txt containning the string
 ~~~
 ---
 ## ReadFromFile
@@ -586,8 +663,11 @@ Value is returned via out reference parameter
 
 **Example**:  
 ~~~C#
+string dataInFile;
+StringHelper.ReadFromFile(out dataInFile, "C:\FileToSave.txt");
 
 --- RESULT ---
+dataInFile => "The quick brown fox jumps over a lazy dog"
 ~~~
 ---
 ## ContainsCultureInvariant
@@ -616,8 +696,11 @@ None
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.ContainsCultureInvariant("brown");
 
 --- RESULT ---
+result => True
 ~~~
 ## EqualsCultureInveriant
 _Full Namespace_:  
@@ -645,8 +728,11 @@ None
 
 **Example**:  
 ~~~C#
+string myString = "The quick brown fox jumps over a lazy dog";
+var result = myString.EqualsCultureInveriant("brown");
 
 --- RESULT ---
+result => False
 ~~~
 ## HasValue
 _Full Namespace_:  
@@ -673,8 +759,15 @@ None
 
 **Example**:  
 ~~~C#
+string firstString = String.Empty;
+string secondString = "Has Some Value";
+
+var result1 = firstString.HasValue();
+var result2 = secondString.HasValue();
 
 --- RESULT ---
+result1 => False
+result2 => True
 ~~~
 ## IsGuid
 _Full Namespace_:  
@@ -701,8 +794,27 @@ True or False if passes evaluation
 
 **Example**:  
 ~~~C#
+string GUID_N_FORMAT = "b04219cbf24b4f318a4963362b4e8d4b";
+string GUID_D_FORMAT = "b04219cb-f24b-4f31-8a49-63362b4e8d4b";
+string GUID_B_FORMAT = "{b04219cb-f24b-4f31-8a49-63362b4e8d4b}";
+string GUID_P_FORMAT = "(b04219cb-f24b-4f31-8a49-63362b4e8d4b)";
+string GUID_X_FORMAT = "{0xb04219cb,0xf24b,0x4f31,{0x8a,0x49,0x63,0x36,0x2b,0x4e,0x8d,0x4b}}";
+string NOT_A_GUID = "HELLO-MOM-HOW-ARE-YOU";
+
+var result1 = GUID_N_FORMAT.IsGuid();
+var result2 = GUID_N_FORMAT.IsGuid();
+var result3 = GUID_N_FORMAT.IsGuid();
+var result4 = GUID_N_FORMAT.IsGuid();
+var result5 = GUID_N_FORMAT.IsGuid();
+var result6 = GUID_N_FORMAT.IsGuid();
 
 --- RESULT ---
+result1 => True
+result2 => True
+result3 => True
+result4 => True
+result5 => True
+result6 => False
 ~~~
 ## IsNumeric
 _Full Namespace_:  
@@ -731,8 +843,18 @@ True or False if passes evaluation
 
 **Example**:  
 ~~~C#
+string integerString = "5";
+string doubleDecimalFloatString = "5.5";
+string alphaNumbericString = "ABC123";
+
+var result1 = integerString.IsNumeric();
+var result2 = doubleDecimalFloatString.IsNumeric();
+var result3 = alphaNumbericString.IsNumeric();
 
 --- RESULT ---
+result1 => True
+result2 => True
+result3 => False
 ~~~
 ## IsValidEmail
 _Full Namespace_:  
@@ -760,8 +882,18 @@ True or False if passes evaluation
 
 **Example**:  
 ~~~C#
+string standardEmail = "johndoe@example.com";
+string customEmail = "john_doe@example.com";
+string invalidEmail = "john*doe@example.com";
+
+var result1 = standardEmail.IsValidEmail();
+var result2 = customEmail.IsValidEmail(@"^[\w-\._]+@([\w-]+\.)+[\w-]{2,4}$");
+var result3 = invalidEmail.IsValidEmail();
 
 --- RESULT ---
+result1 => True
+result2 => True
+result3 => False
 ~~~
 ## IsValidIpAddress
 _Full Namespace_:  
@@ -789,8 +921,21 @@ True or False if passes evaluation
 
 **Example**:  
 ~~~C#
+string ipAddress1 = "0.0.0.0";
+string ipAddress2 = "1.1.1.1";
+string ipAddress3 = "254.254.254.254";
+string ipAddress4 = "255.255.255.255";
+
+var result1 = ipAddress1.IsValidIpAddress();
+var result2 = ipAddress2.IsValidIpAddress();
+var result3 = ipAddress3.IsValidIpAddress();
+var result4 = ipAddress4.IsValidIpAddress();
 
 --- RESULT ---
+result1 => False
+result2 => True
+result3 => True
+result4 => False
 ~~~
 ## IsValidPostalCode
 _Full Namespace_:  
@@ -821,6 +966,19 @@ True or False if passes evaluation
 
 **Example**:  
 ~~~C#
+string postalCodeUSA1 = "12345";
+string postalCodeUSA2 = "12345-1234";
+string postalCodeUK1 = "SW1A 2JY";
+string postalCodeUK2 = "SW1A2JY";
+
+var result1 = postalCodeUSA1.IsValidPostalCode(Country.UNITED_STATES);
+var result2 = postalCodeUSA2.IsValidPostalCode(Country.UNITED_STATES);
+var result3 = postalCodeUK1.IsValidPostalCode(Country.UNITED_KINGDOM);
+var result4 = postalCodeUK2.IsValidPostalCode(Country.UNITED_KINGDOM);
 
 --- RESULT ---
+result1 => True
+result2 => True
+result3 => True
+result4 => True
 ~~~
