@@ -25,6 +25,13 @@ None
 
 **Example**:  
 ~~~C#
+Object object1;
+AClass myClass = new AClass();
+
+var result1 = object1.IsNull();
+var result2 = myClass.IsNull():
 
 --- RESULT ---
+result1 => True
+result2 => False
 ~~~

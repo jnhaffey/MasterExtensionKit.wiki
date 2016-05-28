@@ -29,9 +29,12 @@ The detected encoding type
 Any exception possible with File  
 
 **Example**:  
+_Assume the file C:\TestFile.txt exists and it was encoded using ASCII_
 ~~~C#
+var result = helpers.GetTextFileEncoding("C:\TestFile.txt");
 
 --- RESULT ---
+result => Encoding.ASCII
 ~~~
 ## GetEncoding
 _Full Namespace_:  
@@ -57,7 +60,10 @@ The file's encoding type
 Any exception possible with File  
 
 **Example**:  
+_Assume the file C:\TestFile.txt exists and it was encoded using ASCII_
 ~~~C#
+var result = helpers.GetTextFileEncoding("C:\TestFile.txt");
 
 --- RESULT ---
+result => Encoding.ASCII
 ~~~

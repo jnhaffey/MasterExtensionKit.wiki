@@ -26,8 +26,13 @@ The updated stringbuilder source
 
 **Example**:  
 ~~~C#
+StringBuilder myStringBuilder = new StringBuilder();
+var result1 = myStringBuilder.ApendIf(10 > 100, "The World is upsidedown");
+var result2 = myStringBuilder.AppendIf(10 < 100, "Everything is right in the world");
 
 --- RESULT ---
+result1.ToString() => String.Empty;
+result2.ToString() => "Everything is right in the world"
 ~~~
 ## AppendLineIf
 _Full Namespace_:  
@@ -56,6 +61,11 @@ The updated stringbuilder source
 
 **Example**:  
 ~~~C#
+StringBuilder myStringBuilder = new StringBuilder();
+var result1 = myStringBuilder.ApendIf(10 > 100, "The World is upsidedown");
+var result2 = myStringBuilder.AppendIf(10 < 100, "Everything is right in the world");
 
 --- RESULT ---
+result1.ToString() => String.Empty;
+result2.ToString() => "Everything is right in the world" + Environment.NewLine
 ~~~

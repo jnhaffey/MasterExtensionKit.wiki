@@ -248,11 +248,27 @@ The ordered collection
 
 **Example**:  
 ~~~C#
+public class Account
+{
+    public int Id {get; set;}
+    public decimal Balance {get; set;}
+}
+
+List<Account> collection = new List<Account>
+{
+    new Account {Id = 1, Balance = 1258.15},
+    new Account {Id = 2, Balance = 435.35},
+    new Account {Id = 3, Balance = 90.79},
+    new Account {Id = 4, Balance = 859.00},
+}
+
+var results = collection.OrderByAscending("Balance");
 
 --- RESULT ---
+results => [{Id = 3, Balance = 90.79},{Id = 2, Balance = 435.35},{Id = 4, Balance = 859.00},{Id = 1, Balance = 1258.15}]
 ~~~
 ___
-## OrderByAscending
+## OrderByDescending
 _Full Namespace_:  
 `MasterExtensionKit.Core.Collection.Functions`
 
@@ -280,8 +296,24 @@ The ordered collection
 
 **Example**:  
 ~~~C#
+public class Account
+{
+    public int Id {get; set;}
+    public decimal Balance {get; set;}
+}
+
+List<Account> collection = new List<Account>
+{
+    new Account {Id = 1, Balance = 1258.15},
+    new Account {Id = 2, Balance = 435.35},
+    new Account {Id = 3, Balance = 90.79},
+    new Account {Id = 4, Balance = 859.00},
+}
+
+var results = collection.OrderByDescending("Balance");
 
 --- RESULT ---
+results => [{Id = 1, Balance = 1258.15},{Id = 4, Balance = 859.00},{Id = 2, Balance = 435.35},{Id = 3, Balance = 90.79}]
 ~~~
 ___
 ## Page
@@ -312,8 +344,11 @@ The requested page of the paged collection
 
 **Example**:  
 ~~~C#
+List<int> collection = new List<int> {10, 9, 8, 7, 6, 5, 4, 3, 2, 1};
+var result = collection.Page(2,2);
 
 --- RESULT ---
+result => {8, 7}
 ~~~
 ___
 ## Range
@@ -344,8 +379,11 @@ The requested range with in the collection
 
 **Example**:  
 ~~~C#
+List<int> collection = new List<int> {10, 9, 8, 7, 6, 5, 4, 3, 2, 1};
+var result = collection.Range(5,6);
 
 --- RESULT ---
+result => {5, 4}
 ~~~
 ___
 ## Search
@@ -374,8 +412,27 @@ The filtered collection results from the search
 
 **Example**:  
 ~~~C#
+public class Customer
+{
+    public int Id {get; set;}
+    public string Name {get; set;}
+    public decimal Balance {get; set;}
+}
+
+List<Customer> collection = new List<Customer>
+{
+    new Customer {Id = 1, Name = "John", Balance = 100},
+    new Customer {Id = 2, Name = "Jan", Balance = 75},
+    new Customer {Id = 3, Name = "Dan", Balance = 250},
+    new Customer {Id = 4, Name = "Fred", Balance = 100},
+}
+
+var results1 = collection.Search("Dan");
+var results2 = collection.Search(100);
 
 --- RESULT ---
+results1 => [{Id = 3, Name = "Dan", Balance = 250}]
+results2 => [{Id = 1, Name = "John", Balance = 100},{Id = 4, Name = "Fred", Balance = 100}]
 ~~~
 ___
 ## Shuffle
@@ -403,11 +460,16 @@ The shuffled collection
 
 **Example**:  
 ~~~C#
+List<int> collection = new List<int> {1, 2, 3, 4, 5};
+var results1 = collection.Shuffle();
+var results2 = collection.Shuffle();
 
 --- RESULT ---
+results1 => Will not equal collection nor will they equal results2
+results1 => Will not equal collection nor will they equal results1
 ~~~
 ___
-## WhereIf (v1)
+## WhereIf
 _Full Namespace_:  
 `MasterExtensionKit.Core.Collection.Functions`
 
@@ -421,12 +483,12 @@ _Full Namespace_:
 
 |Name |Type | Description |Default |
 |-----|------|------|------|
-|source |`IEnumerable<TSource>` |The Collection Source |N/A |
+|source |`<TSource>` => IQuerable OR IEnumerable |The Collection Source |N/A |
 |condition |`bool` |The condition flag to execute the predicate |N/A |
 |predicate |`Func<TSource, bool>` |The predicate to be executed |N/A |
   
 **Returns**:  
-`IEnumerable<T>`  
+`<TSource>`  
 The collection filtered on the where clause, if executed
   
 **Possible Exceptions**:  
@@ -434,38 +496,29 @@ The collection filtered on the where clause, if executed
 
 **Example**:  
 ~~~C#
+public class Customer
+{
+    public int Id {get; set;}
+    public string Name {get; set;}
+    public decimal Balance {get; set;}
+}
+
+List<Customer> collection = new List<Customer>
+{
+    new Customer {Id = 1, Name = "John", Balance = 100},
+    new Customer {Id = 2, Name = "Jan", Balance = 75},
+    new Customer {Id = 3, Name = "Dan", Balance = 250},
+    new Customer {Id = 4, Name = "Fred", Balance = 100},
+}
+
+bool OnlyAccountsLessThan100 = true;
+bool OnlyAccountsMoreThan100 = false;
+
+var results1 = collection.WhereIf(OnlyAccountsLessThan100, c => c.Balance < 100);
+var results2 = collection.WhereIf(OnlyAccountsMoreThan100, c => c.Balance > 100);
 
 --- RESULT ---
-~~~
-___
-## WhereIf (v2)
-_Full Namespace_:  
-`MasterExtensionKit.Core.Collection.Functions`
-
-**Description**:  
- Executes the predicate, only if the condition is true
-
-**Signature(s)**:  
-`source.WhereIf<TSource>(bool condition, Func<TSource, bool> predicate)`  
-
-**Parameters**:
-
-|Name |Type | Description |Default |
-|-----|------|------|------|
-|source |`IQueryable<TSource>` |The Collection Source |N/A |
-|condition |`bool` |The condition flag to execute the predicate |N/A |
-|predicate |`Func<TSource, bool>` |The predicate to be executed |N/A |
-  
-**Returns**:  
-`IQueryable<T>`  
-The collection filtered on the where clause, if executed
-  
-**Possible Exceptions**:  
-`SourceNullException`    
-
-**Example**:  
-~~~C#
-
---- RESULT ---
+results1 => [{Id = 2, Name = "Jan", Balance = 75}]
+results2 => [{Id = 1, Name = "John", Balance = 100},{Id = 2, Name = "Jan", Balance = 75},{Id = 3, Name = "Dan", Balance = 250},{Id = 4, Name = "Fred", Balance = 100},]
 ~~~
 ___
